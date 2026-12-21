@@ -5,6 +5,14 @@
 - Retriever results -> evaluate retrieved context
 - Generator results -> evaluate generated answer separately
 
+### Retriever Evaluation
+- Metrics / failure points of retriever: precision, recall
+- Precision: out of all the retrieved results, how many can correctly answer the query
+- Recall: out of all the relevant chunks, how many were retrieved
+- Ideally, recall and precision should be high
+- Be careful of the tradeoff between precision and recall as increasing one usually decreases the other
+- These two are reference based evals
+
 ## Step 2: Pipeline evaluation
 - Evaluate the rag pipeline based on the rag evaluation triad
 - Metrics include: context relevance, faithfulness, answer relevance
